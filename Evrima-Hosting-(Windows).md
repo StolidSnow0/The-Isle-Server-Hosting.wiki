@@ -207,6 +207,53 @@ This is required for your server to be properly setup and shown in the server li
 
 _**Note: If this is deleted randomly when starting or stopping your server you can also include this in the .bat instead.**_
 
+### Info: Game.ini
+Setting | Setting {Value} & Description | 
+--- | --- 
+AdminSteamIDs= | {STEAMID64} Add admins to the server. To add more, just copy paste this under the first one and enter the other ID's. |
+WhitelistIDs=	| {STEAM64ID} Allows you to whitelist specific players into the server, if enabled under GameSession. Should be empty if whitelist is disabled. |
+VIPs= | {STEAMID64} Add VIPs to the server. To add more, just copy paste this under the first one and enter the other ID's. VIP players can skip the queue without having to be admin.
+AllowedClasses= |	{DinoID} List of all enabled classes - can also be managed in Admin Panel in real time. (example: Dryosaurus)
+ServerName=	| {My Server} Simply put, this is the name that will show up in the server list when searching for it.
+MaxPlayerCount= |	{Value} Enter in the number of players you want to be able to connect to the server. (example: MaxPlayerCount=100) 100+ not recommended.
+bEnableHumans= |	{true/false} Set to true if you want to run around with a flashlight and kick an animal.
+bQueueEnabled= |	{true/false} This setting allows players to wait in queue for your server if it is full.
+QueuePort= |	{Value} If bQueueEnabled is set to true, this is required to be set in order to use the queue feature. You are required to forward the port to use this feature. (Default Value: 10000)
+bServerPassword= |	{true/false} When enabled, this setting adds a password to your server that will be required before being allowed to connect to it.
+ServerPassword= |	{"Password"} This is related to the bServerPassword setting, with it set to true this will be the password required to enter your server.
+bRconEnabled= |	{true/false} This will allow you to use Rcon on your server. (Default Value: true)
+RconPassword= |	{xxxxxxxxxxxxxx} This will be the password required to login to Rcon. DO NOT give this out.
+RconPort= |	{Value} This sets the port Rcon will use to connect to it. (Default Value: 8888)
+bServerDynamicWeather= |	{true/false} Enabling this allows the dynamic weather system on the server. (Default Value: true)
+MinWeatherVariationInterval= |	{Value} Set in seconds how often to switch weather. (Default Value: 600)
+MaxWeatherVariationInterval= |	{Value} Set in seconds how often to switch weather. (Default Value: 900)
+ServerDayLengthMinutes= |	{Default Value: 45} This setting determines the length of day on the server in minutes.
+ServerNightLengthMinutes= |	{Default Value: 25} This setting determines the length of night on the server in minutes.
+bServerWhitelist= |	{true/false} When set to true, this setting will enable server whitelisting. This will only allow players you specify to join the server. Add whitelist steam ids in GameStateBase section. (Default Value: false)
+bEnableGlobalChat= |	{true/false} This setting determines whether you have Global Chat enabled on the server. (Default Value:false)
+bSpawnAI= |	{true/false} This setting determines whether you have AI spawning in your server. (Default Value:true)
+AIDensity= |	{Value} A multiplier that spawns more groups of AI the higher the number. (Default Value:1)
+AISpawnInterval= |	{true/false} How frequent in seconds to check if AI should be spawned. (Default Value:40)
+MapName= |	{MapName} This setting determines which map the server loads up in. (Example: Gateway)
+bEnableMigration= |	{true/false} Choose if your server has migration zones enabled or not. (Default Value:true)
+MaxMigrationTime= |	{X Seconds} How frequent migration zones change. (Default Value:5400)
+SpeciesMigrationTime= |	{Value} Max time a species MZ stays active. (Default Value:10800)
+bEnableMassMigration= |	{true/false} Enable/Disable Mass migration. (Default Value:true)
+MassMigrationTime= |	{Value} Value is in seconds 12h - How often new mass migration is set. (Default Value:43200)
+MassMigrationDisableTime= |	{Value} Value is in seconds 2h - How long a mass migration last once set. (Default Value:7200)
+bEnablePatrolZones= |	{true/false} Enable/Disable PatrolZone system. (Default Value:true)
+GrowthMultiplier= |	{Value} Universal multiplier for growth, putting this number too high will stop it from working. (stay below ~40) (Default Value:1)
+bServerFallDamage= |	{true/false} This setting allows you to enable or disable fall damage on the server.
+bAllowRecordingReplay= |	{true/false} This setting will allow players to record replays while they play in your server if set to true.
+bSpawnPlants= |	{true/false} This setting will enable or disable plants being spawned on the map. Most likely plants refers to "bushes" and plants that herbivores eat. (Default Value: true)
+PlantSpawnMultiplier= |	{Value} Multiplies how many plants to spawn, rise this value to increase plant spawn amount. (Default Value: 1)
+bEnableMutations= |	{true/false} This setting will enable or disable mutations. (Default Value: true)
+bEnableDiets= |	{true/false} Enable/Disable diets, no more buffs. (Default Value: true)
+bUseRegionSpawning= |	{true/false} Enable/Disable the region menu when selecting a character.
+bUseRegionSpawnCooldown= |	{true/false} Enable region cooldown.
+RegionSpawnCooldownTimeSeconds= |	{Value in seconds (30)} Sets the region spawn cooldown in seconds before being able to select that region again.
+Discord= |	{"Invite Link"} When people click the Discord button on your server, this will take them right to the linked Discord. (Example: Discord="https://discord.gg/INVITECODEHERE")
+
 # Launching the Server
 Time to setup how you're going to launch the server. 
 
