@@ -150,3 +150,20 @@ To launch the server this way, go to the directory you installed the server and 
 
 Make sure you change the Ports, Map and Gamemode to your liking and click Ok. Then you just double click this shortcut to launch the server.
 This way does not get automatic updates or automatic restarts since you're missing the space in the field for it but this is a nice simple way to make sure it's working.
+
+## Info: Game.ini
+Setting | Setting {Value} & Description | 
+--- | --- 
+ServerName= | {My Amazing Server} This will be the name of your server that will show up in the server list.
+bServerGlobalChat= | {true/false} When enabled, this will allow players to communicate with everyone in the server. When disabled, players will only be able to speak in Local Chat and Group Chat to Dinos of the same species.
+bServerNameTags= | {true/false} With this setting set to true, all players will have their name tags and profile pictures above their head. When disabled, only players in a group can see each others name tags.
+bServerGrowth= | {true/false} When enabled, this allows players to grow from Hatchling/Juvie to Adult. When false, players will choose their character and spawn in fully grown without needing to passively grow.
+bServerFallDamage= | {true/false} When set to true, players will take fall damage from certain heights.
+bServerAllowTurnInPlace= | {true/false} Controls the ability for the player to turn in place (aka. Alt Turn) in the server.
+bServerAllowReplayRecording= | {true/false} When set to true, players will be allowed to record replays in your server.
+ServerDeadBodyTime= | {Value} How many seconds before corpses/bodies despawn.
+ServerRespawnTime= | {Default Value: 30} This setting determines how long before a player is allowed to respawn. (Sandbox Only)
+ServerLogoutTime= | {Default Value: 60} This setting determines how long before a player can safelog. If a player logs out before this timer completes, their dinosaur will stay in the server for some time.
+ServerDiscord= | {invitecode} Entering in a discord invite code here will allow players to join your discord server when they click the Discord button on the server list. Note: This setting only requires the invite code, not the whole discord.gg link.
+ServerAdmins= |	{steamID64} Entering in a players Steam ID into this will give them access to admin commands, and a yellow name. Multiple admins can be added by adding multiple of this setting under each other.
+DisabledDinosaurs= | {DinoCode} Entering in the code of a dinosaur here will disable them from the playable characters list. (Example: Entering "UtahAdultS" will disable the Adult Utah from being selected.) Multiple dinosaurs can be disabled by entering multiple of this setting under each other.
