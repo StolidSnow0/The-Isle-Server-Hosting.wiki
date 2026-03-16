@@ -247,7 +247,7 @@ To launch the server this way, go to the directory you installed the server and 
 
 Make sure you change the Port to your specific port you are using and click Ok. Then you just double click this shortcut to launch the server. This way does not get automatic updates or automatic restarts since you're missing the space in the field for it but this is a nice simple way to make sure it's working.
 
-## Info: Game.ini
+# Info: Game.ini
 Setting | Setting {Value} & Description | 
 --- | --- 
 AdminSteamIDs= | {STEAMID64} Add admins to the server. To add more, just copy paste this under the first one and enter the other ID's. |
