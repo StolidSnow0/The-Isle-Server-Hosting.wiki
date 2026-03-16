@@ -62,21 +62,21 @@ Initially, upon pressing enter on this command it'll likely say nothing, but thi
 ### Downloading the Dedicated Server Files through Steam
 If you own The Isle and have Steam on your device, open Steam and go the library. Turn on the filter for tools and search for "The Isle Dedicated Server" click on it, click install and it should begin installing. Once it's fully installed you can right click on it and click "Browse Local Files" to find exactly where it's installed, then you should be able to continue with the rest of the guide as normal.
 
-## Server Setup
+# Server Setup
 Once all the files are installed you can head to the directory you created and should find everything you just installed here. Now you can move on to configuring the server to liking.
-### MOTD
+## MOTD
 Legacy has an optional Message of the Day box that shows on players screens every time they join your server. Most people I think use this as a rules box or to advertise their servers Discord.
 
 To enable this, simply head to the directory that you installed your server to _eg. C:\TheIsleServer_ and then go to **TheIsle>Saved** and create a **MOTD.txt** file here. If left empty, it will not show up, but once you enter in whatever you want in here it'll show up for each player that logs in.
 
-### Configuring your Server
+## Configuring your Server
 Now it's time to setup your server to make it stand out amongst the server list.
 
 In the directory you installed your server to, go to TheIsle>Saved>Config>WindowsServer and edit the Game.ini.
 
 _Note: If these folders and files are missing for you, you can just create them yourself. For the Game.ini you need to make sure you have File Extensions enabled in the File Explorer, then create the Game.ini as a text file and change the extension to .ini from .txt._
 
-### Game.ini
+## Game.ini
 Below is a preset you can copy into your Game.ini file if you wish. This is all the configuration that is available in the Legacy version of The Isle. Give your server a name, choose if you want fall damage, name tags, whether you want global chat or not etc.
 ```ini
 [/script/theisle.igamesession]
@@ -100,7 +100,7 @@ DisabledDinosaurs=
 ```
 Save the Game.ini once you've configured it to your liking and then you're almost done.
 
-## Launching the Server
+# Launching the Server
 Now all you need is to be able to launch the server. For this you'll need to make sure you have File Extensions on. You can find this setting in either File Explorer, the Control Panel or just type in the windows search "folder" and select the one that says **Show Hidden Files And Folders**. In here, untick "Hide Extensions for known file types" hit Apply and you can move on to the next step.
 
 You'll likely want this in the same directory as your server (or not choose wherever) so create a text file named **Server_Start.bat** (_changing the .txt to .bat_).
@@ -125,12 +125,12 @@ _**Note: Make sure you edit the above to suit your server. For example, the loca
 
 As mentioned above, you can change the Map, Gamemode and how many players can join your server.
 
-### The current maps available are:
+## The current maps available are:
 * /Game/TheIsle/Maps/Landscape3/Isle_V3
 * /Game/TheIsle/Maps/Developer/DV_TestLevel
 * /Game/TheIsle/Maps/Thenyaw_Island/Thenyaw_Island
 
-### Current Gamemodes Available:
+## Current Gamemodes Available:
 * Survival
 * Sandbox
 * ~~Progression~~ _Long since removed. o7_
@@ -140,7 +140,7 @@ You might be wondering what **| set /P "="** does. What it does is makes it so y
 
 Also when you launch your server you should see 2 windows (after steamcmd checks for updates for your server) if you have -log included, the .bat file and the actual server log window. Closing the server log window will stop the server, and closing the .bat window will stop automatic restarts/updates until you reopen it.
 
-### Shortcut Launch
+## Shortcut Launch
 
 This is another way you might choose to launch the server, though you are limited by a character limit within the shortcut itself so it's not exactly ideal but is simpler.
 
