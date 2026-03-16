@@ -131,3 +131,19 @@ As mentioned above, you can change the Map, Gamemode and how many players can jo
 * Survival
 * Sandbox
 * ~~Progression~~ _Long since removed. o7_
+
+### Small Explanation of what's inside the .bat
+You might be wondering what **| set /P "="** does. What it does is makes it so you don't have to press anything if the server ever crashes, it'll just restart on it's own. Which is another thing, this specific .bat will make it so you don't have to deal with the server being offline, you can set how long the timeout is before it restarts if it ever crashes/closes and it'll check for updates, and then start the server all on it's own.
+
+Also when you launch your server you should see 2 windows (after steamcmd checks for updates for your server) if you have -log included, the .bat file and the actual server log window. Closing the server log window will stop the server, and closing the .bat window will stop automatic restarts/updates until you reopen it.
+
+### Shortcut Launch
+
+This is another way you might choose to launch the server, though you are limited by a character limit within the shortcut itself so it's not exactly ideal but is simpler.
+
+To launch the server this way, go to the directory you installed the server and find TheIsleServer.exe. Right click it and create a shortcut, either to the desktop or anywhere. Go to this shortcuts Properties and look at "Target:" which is where you will put the commands to start the server with. Insert the following after the location portion of the text box:
+
+```/Game/TheIsle/Maps/Landscape3/Isle_V3?Port=7777?MaxPlayers=100?game=Survival -log | set /P "="```
+
+Make sure you change the Ports, Map and Gamemode to your liking and click Ok. Then you just double click this shortcut to launch the server.
+This way does not get automatic updates or automatic restarts since you're missing the space in the field for it but this is a nice simple way to make sure it's working.
