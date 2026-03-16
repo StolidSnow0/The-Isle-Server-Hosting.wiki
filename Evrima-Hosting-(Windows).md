@@ -207,7 +207,47 @@ This is required for your server to be properly setup and shown in the server li
 
 _**Note: If this is deleted randomly when starting or stopping your server you can also include this in the .bat instead.**_
 
-### Info: Game.ini
+# Launching the Server
+Time to setup how you're going to launch the server. 
+
+You can launch it from a shortcut, but will be heavily limited on what parameters you can set due to the character limit.
+
+The other option is to launch it using a .bat file, which is the ideal way since you can format it nicely and have a lot of functionality inside.
+
+Starting with the .bat launch you'll need to create a text file anywhere you want called Server_Start.bat. If you turned off Hide File extensions from earlier you should be able to replace the .txt with .bat.
+
+Open it in your text editor now and enter the following:
+
+```bat
+@echo off
+cls
+echo Protecting isle server from crashes...
+title The Isle Server - Your Server Name
+:TheIsle
+echo (%time%) Checking for updates...
+start /wait C:\steamcmd\steamcmd.exe +force_install_dir C:\theisleserver +login anonymous +app_update 412680 -beta evrima validate +quit
+echo (%time%) isle server started.
+start /wait C:\theisleserver\TheIsleServer.exe ?Port=7777 -ini:Engine:[EpicOnlineServices]:DedicatedServerClientId=xyza7891gk5PRo3J7G9puCJGFJjmEguW -ini:Engine:[EpicOnlineServices]:DedicatedServerClientSecret=pKWl6t5i9NJK8gTpVlAxzENZ65P8hYzodV8Dqe5Rlc8 | set /P "="
+echo (%time%) WARNING: isle server closed or crashed, restarting in 1 minute.
+timeout /t 60
+goto TheIsle
+```
+**Note: Make sure you change the location of the server, steamcmd and the ports to what you specifically have set yourself. If left unchanged your server wont start.**
+
+You may also choose to add in ```/Game/TheIsle/Maps/Game/Gateway/Gateway``` before ```?Port=7777``` if using Map=Gateway in the Game.ini somehow fails to work for you.
+
+This batch file will launch SteamCMD, check for updates, install said updates if there are any, and then start your server. The batch window will remain open along with the log window if you add -log after ```?Port=7777```. 
+
+The log window if closed, will close the server, and the batch window if closed wont automatically restart the server if it crashes.
+
+## Shorcut Launch
+To launch the server this way, go to the directory you installed the server and find TheIsleServer.exe. Right click it and create a shortcut, either to the desktop or anywhere. Go to this shortcuts Properties and look at "Target:" which is where you will put the commands to start the server with. Insert the following after the location portion of the text box:
+
+```?Port=7777 -ini:Engine:[EpicOnlineServices]:DedicatedServerClientId=xyza7891gk5PRo3J7G9puCJGFJjmEguW -ini:Engine:[EpicOnlineServices]:DedicatedServerClientSecret=pKWl6t5i9NJK8gTpVlAxzENZ65P8hYzodV8Dqe5Rlc8 | set /P "="```
+
+Make sure you change the Port to your specific port you are using and click Ok. Then you just double click this shortcut to launch the server. This way does not get automatic updates or automatic restarts since you're missing the space in the field for it but this is a nice simple way to make sure it's working.
+
+## Info: Game.ini
 Setting | Setting {Value} & Description | 
 --- | --- 
 AdminSteamIDs= | {STEAMID64} Add admins to the server. To add more, just copy paste this under the first one and enter the other ID's. |
@@ -253,43 +293,3 @@ bUseRegionSpawning= |	{true/false} Enable/Disable the region menu when selecting
 bUseRegionSpawnCooldown= |	{true/false} Enable region cooldown.
 RegionSpawnCooldownTimeSeconds= |	{Value in seconds (30)} Sets the region spawn cooldown in seconds before being able to select that region again.
 Discord= |	{"Invite Link"} When people click the Discord button on your server, this will take them right to the linked Discord. (Example: Discord="https://discord.gg/INVITECODEHERE")
-
-# Launching the Server
-Time to setup how you're going to launch the server. 
-
-You can launch it from a shortcut, but will be heavily limited on what parameters you can set due to the character limit.
-
-The other option is to launch it using a .bat file, which is the ideal way since you can format it nicely and have a lot of functionality inside.
-
-Starting with the .bat launch you'll need to create a text file anywhere you want called Server_Start.bat. If you turned off Hide File extensions from earlier you should be able to replace the .txt with .bat.
-
-Open it in your text editor now and enter the following:
-
-```bat
-@echo off
-cls
-echo Protecting isle server from crashes...
-title The Isle Server - Your Server Name
-:TheIsle
-echo (%time%) Checking for updates...
-start /wait C:\steamcmd\steamcmd.exe +force_install_dir C:\theisleserver +login anonymous +app_update 412680 -beta evrima validate +quit
-echo (%time%) isle server started.
-start /wait C:\theisleserver\TheIsleServer.exe ?Port=7777 -ini:Engine:[EpicOnlineServices]:DedicatedServerClientId=xyza7891gk5PRo3J7G9puCJGFJjmEguW -ini:Engine:[EpicOnlineServices]:DedicatedServerClientSecret=pKWl6t5i9NJK8gTpVlAxzENZ65P8hYzodV8Dqe5Rlc8 | set /P "="
-echo (%time%) WARNING: isle server closed or crashed, restarting in 1 minute.
-timeout /t 60
-goto TheIsle
-```
-**Note: Make sure you change the location of the server, steamcmd and the ports to what you specifically have set yourself. If left unchanged your server wont start.**
-
-You may also choose to add in ```/Game/TheIsle/Maps/Game/Gateway/Gateway``` before ```?Port=7777``` if using Map=Gateway in the Game.ini somehow fails to work for you.
-
-This batch file will launch SteamCMD, check for updates, install said updates if there are any, and then start your server. The batch window will remain open along with the log window if you add -log after ```?Port=7777```. 
-
-The log window if closed, will close the server, and the batch window if closed wont automatically restart the server if it crashes.
-
-## Shorcut Launch
-To launch the server this way, go to the directory you installed the server and find TheIsleServer.exe. Right click it and create a shortcut, either to the desktop or anywhere. Go to this shortcuts Properties and look at "Target:" which is where you will put the commands to start the server with. Insert the following after the location portion of the text box:
-
-```?Port=7777 -ini:Engine:[EpicOnlineServices]:DedicatedServerClientId=xyza7891gk5PRo3J7G9puCJGFJjmEguW -ini:Engine:[EpicOnlineServices]:DedicatedServerClientSecret=pKWl6t5i9NJK8gTpVlAxzENZ65P8hYzodV8Dqe5Rlc8 | set /P "="```
-
-Make sure you change the Port to your specific port you are using and click Ok. Then you just double click this shortcut to launch the server. This way does not get automatic updates or automatic restarts since you're missing the space in the field for it but this is a nice simple way to make sure it's working.
