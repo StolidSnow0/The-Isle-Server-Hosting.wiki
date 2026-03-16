@@ -2,6 +2,6 @@
 
 ## The two branches you can usually host in are the Legacy branch and the Evrima branch.
 
-### [Legacy Guide](https://github.com/StolidSnow0/The-Isle-Server-Hosting/wiki/Legacy-Hosting)
+### [Legacy Guide](https://github.com/StolidSnow0/The-Isle-Server-Hosting/wiki/Legacy-Hosting-(Windows))
 
-### [Evrima Guide]
+### [Evrima Guide](https://github.com/StolidSnow0/The-Isle-Server-Hosting/wiki/Evrima-Hosting-(Windows))
