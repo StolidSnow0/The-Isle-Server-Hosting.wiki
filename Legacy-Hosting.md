@@ -47,7 +47,7 @@ _**Note: It's also important to recognize some modems/routers don't allow Revers
 ## Installing The Server
 There's a few ways to go about this. You can either install SteamCMD and install the server through that, or if you have Steam and own The Isle, then you can install the included **The Isle Dedicated Server** "tool" that comes with it. Both do the same, one is just simpler to install.
 
-### Installing SteamCMD
+### Downloading SteamCMD
 To install SteamCMD, simply head to the SteamCMD wiki's "[Downloading SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD#Downloading_SteamCMD)" section and download the .zip found under Windows.
 
 Once downloaded extract the .zip somewhere easy to find and then launch SteamCMD. Let it update and then continue.
