@@ -151,7 +151,7 @@ To launch the server this way, go to the directory you installed the server and 
 Make sure you change the Ports, Map and Gamemode to your liking and click Ok. Then you just double click this shortcut to launch the server.
 This way does not get automatic updates or automatic restarts since you're missing the space in the field for it but this is a nice simple way to make sure it's working.
 
-## Info: Game.ini
+# Info: Game.ini
 Setting | Setting {Value} & Description | 
 --- | --- 
 ServerName= | {My Amazing Server} This will be the name of your server that will show up in the server list.
