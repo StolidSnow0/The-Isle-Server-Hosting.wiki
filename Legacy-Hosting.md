@@ -14,8 +14,8 @@ Select Use the following IP address and type in the IPv4 address and subnet mask
 
 In the DNS field, use whichever DNS you prefer. Here I will list Google's DNS but you can use Cloudflare or any others.
 
-Preferred DNS Server: 8.8.8.8
-Alternate DNS Server: 8.8.4.4
+Preferred DNS Server: 8.8.8.8  
+Alternate DNS Server: 8.8.4.4  
 
 Once you've set this all up, you can click Ok and close these windows.
 
@@ -58,6 +58,9 @@ In SteamCMD type 'login anonymous' and hit enter. Now you can either create the 
 Type in Force_Install_Dir C:\TheIsleServer <- Change this to wherever you want it. 
 
 Initially, upon pressing enter on this command it'll likely say nothing, but this is normal. You can move on to typing in **app_update 412680**. This will begin installing The Isle Dedicated Server's files to the directory you chose. This is also the same command you use to update the server, although the Legacy Branch will likely never receive another update until Evrima is merged back into the Main/Legacy branch, replacing Legacy.
+
+### Downloading the Dedicated Server Files through Steam
+If you own The Isle and have Steam on your device, open Steam and go the library. Turn on the filter for tools and search for "The Isle Dedicated Server" click on it, click install and it should begin installing. Once it's fully installed you can right click on it and click "Browse Local Files" to find exactly where it's installed, then you should be able to continue with the rest of the guide as normal.
 
 ## Server Setup
 Once all the files are installed you can head to the directory you created and should find everything you just installed here. Now you can move on to configuring the server to liking.
