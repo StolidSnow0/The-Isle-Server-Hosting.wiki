@@ -53,7 +53,7 @@ Time to configure your server to your liking. Unlike Legacy, Evrima has so much 
 In the directory you installed your server, go to TheIsle>Saved>Config>LinuxServer and create a text file named Game.ini if one doesn't already exist.
 
 ## Game.ini
-Open Game.ini up in a text editor and paste the below example Game.ini in and configure it how you want. You can also refer to the [Game.ini](https://github.com/StolidSnow0/The-Isle-Server-Hosting/blob/main/Evrima/Windows/Config/Game.ini) file in the repo in case I forget to update the below example.
+Open Game.ini up in a text editor and paste the below example Game.ini in and configure it how you want. You can also refer to the [Game.ini](https://github.com/StolidSnow0/The-Isle-Server-Hosting/blob/main/Evrima/Config/Game.ini) file in the repo in case I forget to update the below example.
 
 _**Note: Also keep in mind the Ports below are the default ports the game uses. Make sure they are forwarded if you have them enabled, and if you change them here you need to change them wherever you forwarded them as well.**_
 
