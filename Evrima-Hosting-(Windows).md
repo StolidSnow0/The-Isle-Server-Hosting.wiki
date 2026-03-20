@@ -197,7 +197,7 @@ AllowedClasses=Tyrannosaurus
 Save the Game.ini once you've configured it to your liking and close it.
 
 ## Engine.ini
-Create another file in TheIsle>Saved>Config called Engine.ini and open it with your text editor and add the following:
+Create another file in TheIsle>Saved>Config>WindowsServer called Engine.ini and open it with your text editor and add the following:
 ```ini
 [EpicOnlineServices]
 DedicatedServerClientId=xyza7891gk5PRo3J7G9puCJGFJjmEguW
