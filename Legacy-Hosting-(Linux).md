@@ -56,7 +56,7 @@ In the directory you installed your server to, go to TheIsle>Saved>Config>Window
 _Note: If these folders and files are missing for you, you can just create them yourself._
 
 ## Game.ini
-Below is a preset you can copy into your Game.ini file if you wish. This is all the configuration that is available in the Legacy version of The Isle. Give your server a name, choose if you want fall damage, name tags, whether you want global chat or not etc.
+Below is a preset you can copy into your Game.ini file if you wish. This is all the configuration that is available in the Legacy version of The Isle. Give your server a name, choose if you want fall damage, name tags, whether you want global chat or not etc. This example file is also available in the repo [here](https://github.com/StolidSnow0/The-Isle-Server-Hosting/blob/main/Legacy/Config/Game.ini).
 ```ini
 [/script/theisle.igamesession]
 ServerName=My Amazing Server ; The name of the server to show in the Server List.
