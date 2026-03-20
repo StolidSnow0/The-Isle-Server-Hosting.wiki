@@ -10,4 +10,5 @@
 
 # Linux Guides
 
-Coming Soon...
+### [Legacy Guide](https://github.com/StolidSnow0/The-Isle-Server-Hosting/wiki/Legacy-Hosting-(Linux))
+Evrima Guide | _Coming Soon..._
