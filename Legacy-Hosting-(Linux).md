@@ -35,9 +35,9 @@ in SteamCMD type `Force_Install_Dir /home/youruser/serverlocation` <- Change thi
 
 Nothing should appear once you press Enter. Now type in `login anonymous`.
 
-Now, since Legacy doesn't have a Linux version you'll need to download the Windows version of the files. To do this, type `@sSteamCmdForcePlatformType windows` which should now enable you to download the Windows version of the server files by typing `app_update 412680`.
+Now, since Legacy doesn't have a Linux version you'll need to download the Windows version of the files. To do this, type `@sSteamCmdForcePlatformType windows` which should now enable you to download the Windows version of the server files by typing `app_update 412680 -beta public`.
 
-If you check the folder you downloaded the files to and look in TheIsle>Content>Paks and you see a bunch of PakChunks then you may need to add `-beta public` to the end of `app_update 412680` since it seems to default to the Evrima branch for whatever reason.
+If you check the folder you downloaded the files to and look in TheIsle>Content>Paks and you see a bunch of PakChunks then double check you added `-beta public` to the end of `app_update 412680` since it seems to default to the Evrima branch now.
 
 Once you see `Success! App '412680' fully installed.` you can close out of SteamCMD.
 
