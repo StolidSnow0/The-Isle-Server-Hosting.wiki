@@ -57,7 +57,7 @@ In SteamCMD type 'login anonymous' and hit enter. Now you can either create the 
 
 Type in Force_Install_Dir C:\TheIsleServer <- Change this to wherever you want it. 
 
-Initially, upon pressing enter on this command it'll likely say nothing, but this is normal. You can move on to typing in **app_update 412680**. This will begin installing The Isle Dedicated Server's files to the directory you chose. This is also the same command you use to update the server, although the Legacy Branch will likely never receive another update until Evrima is merged back into the Main/Legacy branch, replacing Legacy.
+Initially, upon pressing enter on this command it'll likely say nothing, but this is normal. You can move on to typing in **app_update 412680 -beta public**. This will begin installing The Isle Dedicated Server's files to the directory you chose. This is also the same command you use to update the server, although the Legacy Branch will likely never receive another update until Evrima is merged back into the Main/Legacy branch, replacing Legacy.
 
 ### Downloading the Dedicated Server Files through Steam
 If you own The Isle and have Steam on your device, open Steam and go the library. Turn on the filter for tools and search for "The Isle Dedicated Server" click on it, click install and it should begin installing. Once it's fully installed you can right click on it and click "Browse Local Files" to find exactly where it's installed, then you should be able to continue with the rest of the guide as normal.
@@ -114,7 +114,7 @@ echo Protecting isle server from crashes...
 title The Isle Server - My Amazing Server
 :TheIsle
 echo (%time%) Checking for updates...
-start /wait C:\steamcmd\steamcmd.exe +force_install_dir C:\TheIsleServer +login anonymous +app_update 412680 validate +quit
+start /wait C:\steamcmd\steamcmd.exe +force_install_dir C:\TheIsleServer +login anonymous +app_update 412680 -beta public validate +quit
 echo (%time%) isle server started.
 start /wait C:\TheIsleServer\TheIsleServer.exe /Game/TheIsle/Maps/Landscape3/Isle_V3?Port=7777?MaxPlayers=100?game=Survival -log | set /P "="
 echo (%time%) WARNING: isle server closed or crashed, restarting in 1 minute.
