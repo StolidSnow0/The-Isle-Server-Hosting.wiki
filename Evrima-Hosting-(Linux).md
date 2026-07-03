@@ -129,6 +129,7 @@ AllowedClasses=Maiasaura
 AllowedClasses=Triceratops
 AllowedClasses=Allosaurus
 AllowedClasses=Tyrannosaurus
+AllowedClasses=Kentrosaurus
 
 // List of all enabled mutations and values. Keep commented out to have all mutations enabled. Enabling any mutations means you must include all mutations you would like available on your server. Listed below are all modifiable mutations with default values. Altering these values may produce unstable gameplay.
 // EnabledMutations=(MutationName=”Hemomania”,EffectValue=0.05)
